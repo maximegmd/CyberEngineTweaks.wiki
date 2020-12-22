@@ -1,1 +1,1 @@
-Moved to [https://wiki.cybermods.net/](https://wiki.cybermods.net/)
+Moved to [https://cp77modding.gitbook.io/cyber-engine-tweaks/](https://cp77modding.gitbook.io/cyber-engine-tweaks/)
